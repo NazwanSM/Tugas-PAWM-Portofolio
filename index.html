@@ -6,37 +6,268 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="asset/favicon.ico" type="image/x-icon">
     <title>Portfolio Website</title>
 </head>
 <body>
-    <header>
-        <a href="#" class="logo">Nazwan</a>
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
 
+    <header id="main-header">
+        <a href="#home" class="logo">Nazwan<span>.</span></a>
         <nav>
-            <a href="#" class="active"> Home</a>
-            <a href="#" >Services</a>
-            <a href="#" >Skills</a>
-            <a href="#" >Education</a>
-            <a href="#" >Experience</a>
-            <a href="#" >Contact</a>
+            <a href="#home">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
         </nav>
     </header>
-    <section class="home">
-        <div class="home-img">
-            <img src="main.png" alt="">
-        </div>
+
+    <section class="home" id="home">
         <div class="home-content">
-            <h1>Hi, It's <span>Nazwan</span></h1>
-            <h3 class="typing-text">I'm a <span></span></h3>
-            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minus labore dolores esse. Odit similique doloribus tenetur doloremque, sunt commodi in ipsa repudiandae debitis deleniti blanditiis quibusdam quaerat neque asperiores ea.</p>
+            <h1>Hi, I'm <span>Nazwan</span></h1>
+            <h3 class="typing-text">A Creative <span></span></h3>
+            <p>Mahasiswa Sistem dan Teknologi Informasi ITB yang memiliki minat di bidang pengembangan perangkat lunak dan dunia fotografi.</p>
             <div class="social-icons">
-                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="#"><i class="fa-brands fa-github"></i></a>
-                <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/nazwan-sm-8742a12bb/" style="--i:1"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/NazwanSM" style="--i:2"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/nzwn_sm/" style="--i:3"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#" style="--i:4"><i class="fa-brands fa-x-twitter"></i></a>
             </div>
-            <a href="#" class="btn">Hire me</a>
+            <a href="#portfolio" class="btn">View My Work</a>
+        </div>
+        <div class="home-img">
+            <div class="img-box">
+                <img src="asset/main.jpg" alt="Foto profil Nazwan">
+            </div>
         </div>
     </section>
+
+    <section class="skills" id="skills">
+        <div class="skills-content">
+            <h2 class="heading">My <span>Skills</span></h2>
+            <p>Tools dan teknologi yang saya gunakan dan kuasai untuk mengembangkan aplikasi dan kebutuhan dokumentasi</p>
+        </div>
+        <div class="skills-grid">
+            <div class="skill-card"><i class="fa-brands fa-html5"></i><h3>HTML5</h3></div>
+            <div class="skill-card"><i class="fa-brands fa-css3-alt"></i><h3>CSS3</h3></div>
+            <div class="skill-card"><i class="fa-brands fa-js"></i><h3>JavaScript</h3></div>
+            <div class="skill-card"><i class="fa-brands fa-react"></i><h3>React</h3></div>
+            <div class="skill-card"><svg viewBox="0 0 256 256" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" preserveAspectRatio="xMidYMid" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <g> <path d="M119.616813,0.0688905149 C119.066276,0.118932037 117.314565,0.294077364 115.738025,0.419181169 C79.3775171,3.69690087 45.3192571,23.3131775 23.7481916,53.4631946 C11.7364614,70.2271045 4.05395894,89.2428829 1.15112414,109.384595 C0.12512219,116.415429 0,118.492153 0,128.025062 C0,137.557972 0.12512219,139.634696 1.15112414,146.665529 C8.10791789,194.730411 42.3163245,235.11392 88.7116325,250.076335 C97.0197458,252.753556 105.778299,254.580072 115.738025,255.680985 C119.616813,256.106338 136.383187,256.106338 140.261975,255.680985 C157.453763,253.779407 172.017986,249.525878 186.382014,242.194795 C188.584164,241.068861 189.00958,240.768612 188.709286,240.518404 C188.509091,240.36828 179.124927,227.782837 167.86393,212.570214 L147.393939,184.922273 L121.743891,146.965779 C107.630108,126.098464 96.0187683,109.034305 95.9186706,109.034305 C95.8185728,109.009284 95.7184751,125.873277 95.6684262,146.465363 C95.5933529,182.52028 95.5683284,183.971484 95.1178886,184.82219 C94.4672532,186.048207 93.9667644,186.548623 92.915738,187.099079 C92.114956,187.499411 91.4142717,187.574474 87.6355816,187.574474 L83.3063539,187.574474 L82.1552297,186.848872 C81.4044966,186.373477 80.8539589,185.747958 80.4785924,185.022356 L79.9530792,183.896422 L80.0031281,133.729796 L80.0782014,83.5381493 L80.8539589,82.5623397 C81.25435,82.0369037 82.1051808,81.3613431 82.7057674,81.0360732 C83.7317693,80.535658 84.1321603,80.4856165 88.4613881,80.4856165 C93.5663734,80.4856165 94.4172043,80.6857826 95.7434995,82.1369867 C96.1188661,82.5373189 110.007429,103.454675 126.623656,128.650581 C143.239883,153.846488 165.962072,188.250034 177.122972,205.139048 L197.392766,235.839522 L198.418768,235.163961 C207.502639,229.259062 217.112023,220.852086 224.719453,212.09482 C240.910264,193.504394 251.345455,170.835585 254.848876,146.665529 C255.874878,139.634696 256,137.557972 256,128.025062 C256,118.492153 255.874878,116.415429 254.848876,109.384595 C247.892082,61.3197135 213.683675,20.9362052 167.288368,5.97379012 C159.105376,3.32158945 150.396872,1.49507389 140.637341,0.394160408 C138.234995,0.143952798 121.693842,-0.131275573 119.616813,0.0688905149 L119.616813,0.0688905149 Z M172.017986,77.4831252 C173.219159,78.0836234 174.195112,79.2345784 174.545455,80.435575 C174.74565,81.0861148 174.795699,94.9976579 174.74565,126.348671 L174.670577,171.336 L166.73783,159.17591 L158.780059,147.01582 L158.780059,114.313685 C158.780059,93.1711423 158.880156,81.2862808 159.030303,80.7108033 C159.430694,79.3096407 160.306549,78.2087272 161.507722,77.5581875 C162.533724,77.0327515 162.909091,76.98271 166.837928,76.98271 C170.541544,76.98271 171.19218,77.0327515 172.017986,77.4831252 Z" fill="#e5383b"> </path> </g> </g></svg><h3>Next.js</h3></div>
+            <div class="skill-card"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="#000000"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"><title>file_type_tailwind</title><path d="M9,13.7q1.4-5.6,7-5.6c5.6,0,6.3,4.2,9.1,4.9q2.8.7,4.9-2.1-1.4,5.6-7,5.6c-5.6,0-6.3-4.2-9.1-4.9Q11.1,10.9,9,13.7ZM2,22.1q1.4-5.6,7-5.6c5.6,0,6.3,4.2,9.1,4.9q2.8.7,4.9-2.1-1.4,5.6-7,5.6c-5.6,0-6.3-4.2-9.1-4.9Q4.1,19.3,2,22.1Z" style="fill:#e5383b"></path></g></svg><h3>Tailwind</h3></div>
+            <div class="skill-card"><i class="fa-brands fa-python"></i><h3>Python</h3></div>
+            <div class="skill-card"><i class="fa-brands fa-java"></i><h3>Java</h3></div>
+            <div class="skill-card"><i class="fa-brands fa-node-js"></i><h3>Node.js</h3></div>
+            <div class="skill-card"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M2 12.1333C2 8.58633 2 6.81283 2.69029 5.45806C3.29749 4.26637 4.26637 3.29749 5.45806 2.69029C6.81283 2 8.58633 2 12.1333 2H19.8667C23.4137 2 25.1872 2 26.5419 2.69029C27.7336 3.29749 28.7025 4.26637 29.3097 5.45806C30 6.81283 30 8.58633 30 12.1333V19.8667C30 23.4137 30 25.1872 29.3097 26.5419C28.7025 27.7336 27.7336 28.7025 26.5419 29.3097C25.1872 30 23.4137 30 19.8667 30H12.1333C8.58633 30 6.81283 30 5.45806 29.3097C4.26637 28.7025 3.29749 27.7336 2.69029 26.5419C2 25.1872 2 23.4137 2 19.8667V12.1333Z" fill="#e5383b"></path> <path d="M8 22.5162V10.2034C8 10.1197 8.035 10.0718 8.11667 10.0718C9.3223 10.0718 10.5274 10 11.7333 10C13.6902 10 15.809 10.6691 16.5517 12.7162C16.7267 13.2188 16.82 13.7333 16.82 14.2718C16.82 15.3009 16.5867 16.1504 16.12 16.8205C14.8164 18.6923 12.557 18.6632 10.5317 18.6632V22.5043C10.5475 22.618 10.4506 22.6718 10.3567 22.6718H8.14C8.04667 22.6718 8 22.6239 8 22.5162ZM10.5433 12.3812V16.4017C11.3464 16.4605 12.1867 16.4669 12.9583 16.2103C13.8102 15.9645 14.2767 15.2272 14.2767 14.3436C14.3003 13.5907 13.8901 12.8683 13.1917 12.5966C12.4294 12.2796 11.3662 12.2606 10.5433 12.3812Z" fill="#161a1d"></path> <path d="M24.0967 15.6074C23.7437 15.4213 23.3677 15.2852 22.979 15.2028C22.4796 15.0853 20.5098 14.6737 20.509 15.7037C20.5265 16.2787 21.4393 16.5604 21.8426 16.7247C23.2585 17.2108 24.8607 18.0797 24.8292 19.8264C24.8725 22.0008 22.7657 22.8701 20.9598 22.8703C20.0197 22.88 19.0403 22.7344 18.1799 22.3308C18.0977 22.2873 18.0449 22.1944 18.0484 22.0996V20.019C18.0391 19.9356 18.1287 19.8627 18.1987 19.9227C19.0417 20.4325 20.0409 20.6801 21.0162 20.6933C21.4467 20.6933 22.2999 20.6516 22.2935 20.019C22.2935 19.412 21.2728 19.1329 20.8659 18.9787C20.2761 18.7682 19.7169 18.4765 19.2036 18.1118C18.4862 17.6001 18.0362 16.7797 18.0484 15.8771C18.0442 13.8297 19.9835 12.9107 21.73 12.9103C22.5464 12.9035 23.4232 12.964 24.1832 13.2956C24.2925 13.3277 24.3151 13.4429 24.3147 13.546V15.4918C24.3216 15.6126 24.1875 15.6537 24.0967 15.6074Z" fill="#161a1d"></path> </g></svg><h3>Photoshop</h3></div>
+            <div class="skill-card"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M2 12.1333C2 8.58633 2 6.81283 2.69029 5.45806C3.29749 4.26637 4.26637 3.29749 5.45806 2.69029C6.81283 2 8.58633 2 12.1333 2H19.8667C23.4137 2 25.1872 2 26.5419 2.69029C27.7336 3.29749 28.7025 4.26637 29.3097 5.45806C30 6.81283 30 8.58633 30 12.1333V19.8667C30 23.4137 30 25.1872 29.3097 26.5419C28.7025 27.7336 27.7336 28.7025 26.5419 29.3097C25.1872 30 23.4137 30 19.8667 30H12.1333C8.58633 30 6.81283 30 5.45806 29.3097C4.26637 28.7025 3.29749 27.7336 2.69029 26.5419C2 25.1872 2 23.4137 2 19.8667V12.1333Z" fill="#e5383b"></path> <path d="M16.7052 22.6201H9.30453C9.17926 22.6201 9.11665 22.5494 9.11671 22.4082V10.1749C9.10285 10.0754 9.18875 9.98729 9.28578 10.0015H11.5774C11.6528 9.99061 11.7193 10.0602 11.7088 10.1364V20.1927H17.0997C17.2123 20.1927 17.2562 20.2505 17.2311 20.3661L16.893 22.4467C16.8901 22.5515 16.8041 22.619 16.7052 22.6201Z" fill="#161a1d"></path> <path d="M18.5853 13.0319H20.6327C20.7456 13.0329 20.847 13.1129 20.8769 13.2246C21.0269 13.5663 21.0454 13.9783 21.046 14.3472C21.3971 13.9279 21.8205 13.5785 22.295 13.3166C22.804 13.0212 23.381 12.8715 23.9657 12.8831C24.0627 12.8689 24.1486 12.957 24.1347 13.0565V15.3876C24.1347 15.4776 24.0719 15.5224 23.9469 15.5224C23.0803 15.4611 21.7311 15.6711 21.1014 16.3701V22.4312C21.1014 22.5468 21.0513 22.6046 20.9511 22.6046H18.7544C18.6465 22.6204 18.5513 22.5208 18.5665 22.4119V15.8307C18.5665 14.9488 18.5852 14.0404 18.4538 13.1668C18.4336 13.0864 18.5087 13.0117 18.5853 13.0319Z" fill="#161a1d"></path> </g></svg><h3>Lightroom</h3></div>
+            <div class="skill-card"><svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M2 12.1333C2 8.58633 2 6.81283 2.69029 5.45806C3.29749 4.26637 4.26637 3.29749 5.45806 2.69029C6.81283 2 8.58633 2 12.1333 2H19.8667C23.4137 2 25.1872 2 26.5419 2.69029C27.7336 3.29749 28.7025 4.26637 29.3097 5.45806C30 6.81283 30 8.58633 30 12.1333V19.8667C30 23.4137 30 25.1872 29.3097 26.5419C28.7025 27.7336 27.7336 28.7025 26.5419 29.3097C25.1872 30 23.4137 30 19.8667 30H12.1333C8.58633 30 6.81283 30 5.45806 29.3097C4.26637 28.7025 3.29749 27.7336 2.69029 26.5419C2 25.1872 2 23.4137 2 19.8667V12.1333Z" fill="#e5383b"></path> <path d="M8 21.7957V9.20796C8 9.12233 8.0351 9.0734 8.11701 9.0734C9.32624 9.0734 10.5349 9 11.7445 9C13.7071 9 15.8323 9.68403 16.5772 11.7769C16.7527 12.2907 16.8463 12.8167 16.8463 13.3672C16.8463 14.4192 16.6123 15.2877 16.1442 15.9728C14.8368 17.8864 12.5706 17.8567 10.5392 17.8567V21.7834C10.5551 21.8997 10.4579 21.9547 10.3637 21.9547H8.14042C8.04681 21.9547 8 21.9058 8 21.7957ZM10.5509 11.4344V15.5446C11.3564 15.6048 12.1992 15.6113 12.9731 15.3489C13.8275 15.0977 14.2954 14.3439 14.2954 13.4406C14.3192 12.6709 13.9077 11.9323 13.2072 11.6546C12.4426 11.3305 11.3763 11.3111 10.5509 11.4344Z" fill="#161a1d"></path> <path d="M18.4325 12.2119H20.4861C20.5993 12.213 20.701 12.2947 20.7309 12.4089C20.8814 12.7582 20.9 13.1795 20.9005 13.5566C21.2527 13.1279 21.6773 12.7708 22.1533 12.5029C22.6638 12.201 23.2425 12.0479 23.8289 12.0598C23.9263 12.0452 24.0124 12.1353 23.9985 12.237V14.6201C23.9985 14.7122 23.9355 14.758 23.8101 14.758C22.9409 14.6953 21.5877 14.91 20.9561 15.6246V21.821C20.9561 21.9392 20.9059 21.9983 20.8054 21.9983H18.6021C18.4939 22.0145 18.3984 21.9127 18.4137 21.8013V15.0731C18.4137 14.1716 18.4324 13.2429 18.3007 12.3498C18.2804 12.2676 18.3556 12.1912 18.4325 12.2119Z" fill="#161a1d"></path> </g></svg><h3>Premiere</h3></div>
+        </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Latest <span>Projects</span></h2>
+        
+        <div class="portfolio-filter">
+            <input type="radio" name="filter" id="filter-all" checked><label for="filter-all">All</label>
+            <input type="radio" name="filter" id="filter-web"><label for="filter-web">Project</label>
+            <input type="radio" name="filter" id="filter-photo"><label for="filter-photo">Photography</label>
+        </div>
+
+        <div class="portfolio-container">
+            <div class="portfolio-box web">
+                <img src="asset/spakbor_hils.png" alt="Portfolio">
+                <div class="portfolio-layer">
+                    <h4>Spakbor Hills</h4>
+                    <p>Game platformer 2D terinspirasi dari Stardew Valley yang dikembangkan menggunakan Java dan konsep Object-Oriented Programming. Pemain menjelajahi dunia dengan berbagai rintangan dan tantangan.</p>
+                    <a href="https://github.com/NazwanSM/IF2010-Tubes-OOP-Kel11"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box photo">
+                <img src="asset/Nusavarta.png" alt="Portfolio">
+                <div class="portfolio-layer">
+                    <h4>Nusavarta</h4>
+                    <p>Aplikasi mobile yang memberikan pengalaman perjalanan yang menarik dan informatif mengenai sejarah di sepanjang perjalanan dengan menggunakan bantuan AI.</p>
+                    <a href="https://github.com/NazwanSM/nusavarta"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box web">
+                <img src="asset/medi.png" alt="Portfolio">
+                <div class="portfolio-layer">
+                    <h4>MediMerge</h4>
+                    <p>MediMerge adalah aplikasi darurat medis berbasis teknologi yang dirancang untuk mengoptimalkan akses layanan kesehatan dalam situasi darurat.</p>
+                    <a href="https://github.com/NazwanSM/Hack4Health_Bismillah_IP_4"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box web">
+                <img src="asset/purr.png" alt="Portfolio">
+                <div class="portfolio-layer">
+                    <h4>Purrmart</h4>
+                    <p>Aplikasi simulasi e-commerce berbasis CLI (command-line interface) yang dikembangkan sebagai tugas besar mata kuliah Algoritma dan Struktur Data STI.</p>
+                    <a href="https://github.com/NazwanSM/IF2111-Tubes-Kelompok-7"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box web">
+                <img src="asset/photosorter.png" alt="Portfolio">
+                <div class="portfolio-layer">
+                    <h4>PhotoSorter</h4>
+                    <p>Aplikasi otomatis untuk mengorganisir foto berdasarkan metadata dan machine learning. Membantu fotografer mengelola koleksi foto dengan efisien.</p>
+                    <a href="https://github.com/NazwanSM/photosorter"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box web">
+                <img src="asset/Turator.png" alt="Portfolio">
+                <div class="portfolio-layer">
+                    <h4>Turator</h4>
+                    <p>Platform pembelajaran online yang menghubungkan tutor dan siswa dengan fitur video call, chat, dan sistem pembayaran.</p>
+                    <a href="https://github.com/NazwanSM/IF2050-2025-K2D-Turator"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box web">
+                <img src="asset/KJK.png" alt="Portfolio">
+                <div class="portfolio-layer">
+                    <h4>Company Profile PT Kartika Jaya Kontruksindo</h4>
+                    <p>Profil perusahaan yang menjelaskan visi, misi, dan layanan yang ditawarkan oleh PT Kartika Jaya Kontruksindo.</p>
+                    <a href="https://kartika-jaya-konstruksindo.vercel.app/"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+            <div class="portfolio-box web">
+                <img src="asset/Ecoband.png" alt="Portfolio">
+                <div class="portfolio-layer">
+                    <h4>Ecoband</h4>
+                    <p>Aplikasi berbasis IOT untuk memantau dan mengelola lingkungan sekitar.</p>
+                    <a href="https://github.com/NazwanSM/Tubes-IOT-Tekplat-Kelompok-1"><i class="fa-solid fa-link"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="experience" id="experience">
+        <h2 class="heading">My <span>Journey</span></h2>
+        <div class="timeline-container">
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2025</p>
+                    <h3>Wisuda Oktober HMIF 2025</h3>
+                    <h4>Wakil Ketua Bidang Creative and Marketing </h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2025</p>
+                    <h3>SPARTA 2024 - Ospek Jurusan HMIF</h3>
+                    <h4>Ketua Divisi Publikasi dan Dokumentasi</h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2025</p>
+                    <h3>Himpunan Mahasiswa Informatika</h3>
+                    <h4>Wakil Ketua Divisi Media and Information</h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2025</p>
+                    <h3>Wisuda April HMIF 2025</h3>
+                    <h4>Ketua Divisi Publikasi dan Dokumentasi</h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2025</p>
+                    <h3>Aku Masuk ITB - AMI 2025</h3>
+                    <h4>Ketua Sub Divisi Aftermovie</h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2024</p>
+                    <h3>Arkavidia 9.0</h3>
+                    <h4>Wakil Ketua Divisi Dokumentasi</h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2024</p>
+                    <h3>Badan Pengurus Angkatan STEI-K'23</h3>
+                    <h4>Ketua Divisi Publikasi</h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2023 - Present</p>
+                    <h3>Institut Teknologi Bandung</h3>
+                    <h4>Sistem dan Teknologi Informasi</h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2021</p>
+                    <h3>OSIS SMA Al Azhar Syifa Budi Parahyangan</h3>
+                    <h4>Wakil Ketua Divisi Multimedia</h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2020 - 2023</p>
+                    <h3>SMA Al Azhar Syifa Budi Parahyangan</h3>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2018</p>
+                    <h3>OSIS SMP Al Azhar Syifa Budi Parahyangan</h3>
+                    <h4>Wakil Ketua OSIS 2</h4>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2017 - 2020</p>
+                    <h3>SMP Al Azhar Syifa Budi Parahyangan</h3>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-content">
+                    <p class="timeline-date">2011 - 2017</p>
+                    <h3>SD Al Azhar Syifa Budi Parahyangan</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2 class="heading">Contact <span>Me</span></h2>
+        <div class="contact-card">
+            <h3>Let's Collaborate</h3>
+            <p>Punya ide atau proyek yang menarik? Saya selalu terbuka untuk diskusi dan kesempatan baru. Hubungi saya melalui email atau media sosial di bawah ini.</p>
+            <a href="mailto:nazwan.siddqi@gmail.com" class="btn">nazwan.siddqi@gmail.com</a>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/nazwan-sm-8742a12bb/"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/NazwanSM"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/nzwn_sm/"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Nazwan.</p>
+    </footer>
+
 </body>
-</html>
